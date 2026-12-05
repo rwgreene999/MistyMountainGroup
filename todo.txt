@@ -42,6 +42,11 @@ feb04,26
 feb04,2026
 * TempQuoteServer "Updated Quotes to utilize the local copy until I find time to reinstall node somewhere"
 
+* undocumended changes 
+
+Dec04,26 
+* Jellykit "page references added to interesting links
+
 Todos 
  
 In general 
