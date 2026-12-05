@@ -47,6 +47,9 @@ feb04,2026
 Dec04,26 
 * Jellykit "page references added to interesting links
 
+Dec04,26 
+* WindowsTools "Updated presentation, added links"
+
 Todos 
  
 In general 
