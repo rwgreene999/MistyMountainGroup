@@ -50,6 +50,10 @@ Dec04,26
 Dec04,26 
 * WindowsTools "Updated presentation, added links"
 
+Dec23,26
+* added email options
+* updated url to access page directly. 
+
 Todos 
  
 In general 
