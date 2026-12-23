@@ -172,6 +172,10 @@ function handleURLQuery() {
   const queryParams = new URLSearchParams(window.location.search);
   handleQueryParams(queryParams);
 
+  for (const [key] of queryParams.entries()) {
+    handlePageSelection(key);
+  }
+
   console.log('handleURLQuery params', Array.from(queryParams.entries()));
   const segments = path.split('/').filter(Boolean);
 
@@ -539,7 +543,7 @@ function toggleInternetSafetyText() {
   const internetLink = document.getElementById('internetLink');
   if (!internetLink) return;
 
-  internetLink.textContent = internetLink.textContent === 'Internet  safety' ? 'Internet privacy' : 'Internet  safety';
+  internetLink.textContent = internetLink.textContent === ' Internet safety' ? 'Internet privacy' : ' Internet safety';
 
   // Update the text every 5 seconds
   setTimeout(toggleInternetSafetyText, 5000);
