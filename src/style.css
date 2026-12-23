@@ -164,6 +164,61 @@ body.theme-dark {
 
 }
 
+body.theme-postmodern {
+  /* Postmodern: dark ink-and-plum base with playful Memphis-inspired accents */
+  --teal-dark: #16121f;
+  /* deep ink aubergine */
+  --teal-mid: #2d2342;
+  /* muted plum shadow */
+  --teal-light: #4a3a68;
+  /* dusty violet surface */
+  --teal-accent: #ff4fa3;
+  /* hot magenta */
+
+  /* Neutral borders + backgrounds */
+  --neutral-border: #4a3360;
+  /* soft violet border */
+  --neutral-bg-light: #241a33;
+  /* plum-tinted panel */
+  --neutral-bg-dark: #100c18;
+  /* near-black background */
+
+  /* Text colors */
+  --text-light: #f4edff;
+  /* pale lavender white */
+  --text-dark: #cfc3e6;
+  /* muted lilac */
+
+  --gradient-main: linear-gradient(to bottom, var(--teal-mid), var(--teal-dark));
+
+  /* Semantic colors */
+  --warning: #ffb347;
+  /* mustard apricot */
+  --success: #3dd6c6;
+  /* electric teal */
+
+  /* Links: cyan, pink, lemon */
+  --link-normal: #4dd8ff;
+  --link-visited: #ff7ad1;
+  --link-hover: #ffe66d;
+  --link-active: #ff4fa3;
+
+  /* Buttons */
+  --button-bg: #ff5fae;
+  --button-border: #ffe66d;
+  --button-text: #160f24;
+
+  /* Glow / focus ring */
+  --glow-accent: 0 0 12px #ff4fa3;
+
+  /* Borders */
+  --border-strong: #c86bfa;
+  --border-soft: #4a3360;
+
+  /* Menu text */
+  --menu-words: #fdf8ff;
+}
+
 
 body.theme-darkOld {
   /* Core dark surfaces */
